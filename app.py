@@ -20,7 +20,7 @@ def inicio():
     <body>
         <div class="card">
             <h1>¡Hola Mundo con Docker y Flask!</h1>
-            <p><strong>Estudiante:</strong> Carlos Javier Gualpa Cuichan</p>
+            <p><strong>Estudiante:</strong> Dennis Santiago Villacis Vasquez</p>
             <span class="badge">Ejecutándose en contenedor Docker (v1)</span>
         </div>
     </body>

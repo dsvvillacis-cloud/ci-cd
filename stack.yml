@@ -4,5 +4,5 @@ services:
   app:
     image: ghcr.io/dsvvillacis-cloud/ci-cd:latest
     ports:
-      - "6002:5000"
+      - "6025:5000"
     restart: always
