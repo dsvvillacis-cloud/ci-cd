@@ -3,6 +3,8 @@ version: '3.8'
 services:
   app:
     image: ghcr.io/dsvvillacis-cloud/ci-cd:latest
+    networks:
+      - traefik-public
     ports:
       - "6025:5000"
     restart: always
